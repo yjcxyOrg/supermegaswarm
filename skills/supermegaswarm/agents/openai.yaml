@@ -1,0 +1,4 @@
+interface:
+  display_name: "SuperMegaSwarm"
+  short_description: "指定一个模型全力并行、独立复核，其他模型照常调用，按证据验收"
+  default_prompt: "$supermegaswarm model=<模型名> <任务与验收要求>"
