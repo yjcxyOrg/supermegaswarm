@@ -1,5 +1,6 @@
 ---
 name: supermegaswarm
+license: MIT
 description: >-
   指定一个模型做极致质量的多代理协作。该模型不省额度，其他模型照常调用。
   用户要求执行 supermegaswarm、super mega swarm，或明确要对某一模型放开用量做大规模并行时使用。

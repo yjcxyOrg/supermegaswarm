@@ -12,6 +12,7 @@
   <a href="https://github.com/yjcxyOrg/supermegaswarm/releases/latest/download/supermegaswarm.zip">下载技能</a>
   &nbsp;·&nbsp; <a href="#安装">安装方法</a>
   &nbsp;·&nbsp; <a href="skills/supermegaswarm/SKILL.md">查看完整规则</a>
+  &nbsp;·&nbsp; <a href="LICENSE">MIT 许可证</a>
 </p>
 
 SuperMegaSwarm 适合需要逐项核对、独立验证的任务。选定一个模型后，它会以质量为先，不为节省额度而减少并行组数、抽样代替全查或跳过复核。设置只在本次任务和后续追问中生效。
@@ -40,7 +41,7 @@ $skill-installer 安装 https://github.com/yjcxyOrg/supermegaswarm/tree/main/ski
 | Codex | `~/.codex/skills/supermegaswarm/SKILL.md` |
 | Antigravity | `~/.gemini/config/skills/supermegaswarm/SKILL.md` |
 
-[技能目录](skills/supermegaswarm)只包含中文指令和 Codex 界面配置，没有可执行脚本。实际并行需要当前环境支持子代理，并且可以调用指定模型。技能也写明了 T3 Code 下的委派方式。
+[技能目录](skills/supermegaswarm)包含中文指令、Codex 界面配置和 MIT 许可证副本，没有可执行脚本。实际并行需要当前环境支持子代理，并且可以调用指定模型。技能也写明了 T3 Code 下的委派方式。
 
 ## 试用
 

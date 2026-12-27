@@ -12,6 +12,7 @@
   <a href="https://github.com/yjcxyOrg/supermegaswarm/releases/latest/download/supermegaswarm.zip">Download skill</a>
   &nbsp;·&nbsp; <a href="#install">Install</a>
   &nbsp;·&nbsp; <a href="skills/supermegaswarm/SKILL.md">Read the instructions</a>
+  &nbsp;·&nbsp; <a href="LICENSE">MIT License</a>
 </p>
 
 SuperMegaSwarm is a multi-agent skill for work where a missed detail matters. Pick one model to explore alternatives, check every item, and investigate disagreements without cutting corners to conserve its quota. The choice lasts for one task, including follow-ups.
@@ -40,7 +41,7 @@ $skill-installer Install https://github.com/yjcxyOrg/supermegaswarm/tree/main/sk
 | Codex | `~/.codex/skills/supermegaswarm/SKILL.md` |
 | Antigravity | `~/.gemini/config/skills/supermegaswarm/SKILL.md` |
 
-The [skill folder](skills/supermegaswarm) contains instructions in Chinese and Codex interface metadata. It has no executable scripts. Actual parallel work requires a host with delegation enabled and access to the selected model. The instructions include routing for T3 Code.
+The [skill folder](skills/supermegaswarm) contains instructions in Chinese, Codex interface metadata, and a copy of the MIT License. It has no executable scripts. Actual parallel work requires a host with delegation enabled and access to the selected model. The instructions include routing for T3 Code.
 
 ## Try it
 
